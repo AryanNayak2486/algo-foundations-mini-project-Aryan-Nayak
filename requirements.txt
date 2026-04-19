@@ -1,0 +1,5 @@
+matplotlib
+numpy
+jupyterlab
+# Note: Using built-in tracemalloc for memory tracking to ensure 
+# stability across different Jupyter environments.
